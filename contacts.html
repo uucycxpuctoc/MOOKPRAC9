@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Личный сайт-портфолио: Александр Дышленко, группа CS 406">
+<title>Контакты — Александр Дышленко</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<header class="header">
+<a class="logo" href="index.html"><span class="mono">АД</span>Александр Дышленко</a>
+<button class="burger" aria-label="Меню" id="burger">☰</button>
+<nav><ul class="menu" id="menu"><li><a href="index.html">Главная</a></li><li><a href="about.html">Обо мне</a></li><li><a href="skills.html">Навыки и резюме</a></li><li class="dd"><a href="projects.html">Проекты ▾</a><ul class="sub"><li><a href="projects.html#web">Веб</a></li><li><a href="projects.html#study">Учебные</a></li></ul></li><li><a href="gallery.html">Галерея</a></li><li><a href="contacts.html" class="active">Контакты</a></li></ul></nav>
+</header>
+<main>
+<section class="page-head"><h1>Контакты</h1><p>Напишите мне — отвечу в течение дня</p></section>
+<section class="section two-col wide">
+<form class="form reveal" id="form" novalidate>
+<label for="name">Имя</label><input id="name" name="name" type="text" required autocomplete="name">
+<label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email">
+<label for="topic">Тема</label><select id="topic" name="topic"><option>Сотрудничество</option><option>Вопрос по проекту</option><option>Другое</option></select>
+<label for="msg">Сообщение</label><textarea id="msg" name="msg" rows="5" required></textarea>
+<label class="check"><input type="checkbox" required> Согласен на обработку данных</label>
+<button class="btn" type="submit">Отправить сообщение</button>
+</form>
+<div class="reveal info"><h2>Связаться</h2>
+<ul class="list"><li><b>Email:</b> dyshlenko@example.com</li><li><b>GitHub:</b> github.com/dyshlenko</li><li><b>Группа:</b> CS 406</li></ul>
+<h2>Адрес</h2><p>Павлодар, Казахстан</p></div>
+</section>
+<div class="toast" id="toast" role="status"></div>
+</main>
+<footer class="footer">
+<div class="foot-in"><p><b>Александр Дышленко</b> · группа CS 406</p><p>Практическая работа № 9 · 2026</p></div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
